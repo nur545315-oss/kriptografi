@@ -1,0 +1,20 @@
+{
+    "data": {
+        "C:\\cryptography\\operasi AES\\file_encrypt.py": "dabeea6e390246b6f2df1452fc881b7d32ca1f4a363dbc0f8483833632c7a26d",
+        "C:\\cryptography\\operasi AES\\hasil.enc": "858a8791b0fa5cd4456d47fda8f6413aa501ade7619bc37407312e88f02f7cee",
+        "C:\\cryptography\\operasi AES\\hasil1.enc": "490bfe2928f6a3a14c9f2ad7ac9829d84765957b31f2a4f60637cc74a40924ee",
+        "C:\\cryptography\\operasi AES\\hasil2.enc": "66110ace80d10461d9c42b49fe1d39d3ba1d41e3b6e5de9ef9264735ddaea5c7",
+        "C:\\cryptography\\operasi AES\\test.txt": "1ec84c350775eea11e1984f37266d3ccbe49f07dde22a9603438171f713eb796",
+        "C:\\cryptography\\RSA\\alice_private.pem": "71adc56f72e6bab8a190d5611add9f992eb007654aa4ddc2a6479ac80491c245",
+        "C:\\cryptography\\RSA\\alice_public.pem": "5b67f67e3f5c4b2b2b33e6273cdefb0f3baca729c5541aabd1274a84ce4acdf0",
+        "C:\\cryptography\\RSA\\bob_private.pem": "54c637f55efd193a4d3fb7e0b2c2dbe49d1169c3abf1139fb15f8de5a5a2e56a",
+        "C:\\cryptography\\RSA\\bob_public.pem": "f671d32cd7abb1bac48ee7b143a58218755ad58fd4bbca5e7da4bb30d1dab256",
+        "C:\\cryptography\\RSA\\ecdh_msg.py": "95c5e6c3954e5936c8139dda6c55583e79dd884ea98924bcb0d6b7b8e1fcdc54",
+        "C:\\cryptography\\RSA\\fim.py": "8b70c56e6abcc354e9e67363b57a712a2d7a873ab7be2c8dcb41ac1918b90efa",
+        "C:\\cryptography\\RSA\\hasil.txt": "a67973466a8ebd303c6637170afdd218606ae8c5c034d8f20a7daf26a5befff1",
+        "C:\\cryptography\\RSA\\secure_msg.py": "d573113e5421b7d7ad17ddad79330d79c97a81293375cdf674c6361349597e40",
+        "C:\\cryptography\\RSA\\test.enc": "c73a0e1c240cbf6d6b574d412370a6a42dfa841bf61f572e5cc0ba7440d5d2db",
+        "C:\\cryptography\\RSA\\test.txt": "a67973466a8ebd303c6637170afdd218606ae8c5c034d8f20a7daf26a5befff1"
+    },
+    "hmac": "c9d3d611f63272eb297815530faf920d60e19fb060dc31a64131558bc1e4acee"
+}
